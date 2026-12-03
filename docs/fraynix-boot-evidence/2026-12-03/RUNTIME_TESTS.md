@@ -1,5 +1,23 @@
 # Fraynix Runtime Tests
 
+## After Local Fixes
+
+The four modified Java classes and the regression harness compiled in an isolated JDK 21 output directory. Seven JVM invocations passed against that build. The live FraynixBoot process remained on its original build, and its HyperCortex checkpoint digest was unchanged.
+
+| Test | Retest result |
+| --- | --- |
+| Advance twice from the same baseline | Both copies advanced from cycle 205 to 206. All 65,536 values changed in each copy, and the two resulting state payloads were bit-identical. |
+| Restore in a fresh JVM | Cycle 206 and all 65,536 values were restored exactly. The complete checkpoint was byte-identical after the idle process saved on shutdown. |
+| Reject the 48-byte fixture | HyperCortex reported a truncated checkpoint and started with zero cycles. Both the explicit save and the shutdown save preserved the rejected file byte for byte. |
+| Bind failure and readiness | With a loopback port occupied, AkashicSync reported the bind error to its caller before the daemon started. On a free loopback port, a TCP connection succeeded after start returned. |
+| Open, close, and reopen HRM | Both renderer threads exited after their respective windows closed, with zero uncaught exceptions. |
+
+The local changes stage and atomically replace complete HyperCortex checkpoints. They keep the existing binary format and preserve a rejected file so its owner can examine it before moving it aside. AkashicSync now binds before reporting readiness and defaults to loopback TCP 42101. Dreamscape retains TCP 42100. Direct inbound LAN sync is outside the local listener configuration tested here. The HRM loop stops when the canvas loses its display peer.
+
+The GitHub draft contains the evidence and test harness. The production Java files remain in the local Fraynix checkout. AEON Prime's extra checkpoint bytes remain a separate finding from the boot audit.
+
+## Before Local Fixes
+
 The December 3, 2026 follow-up ran the existing Java 21 build against isolated fixtures. The live HyperCortex checkpoint had the same SHA-256 before and after the tests. Every state comparison below uses exact floating-point bit patterns.
 
 | Test | Result | Observation |
@@ -12,9 +30,9 @@ The December 3, 2026 follow-up ran the existing Java 21 build against isolated f
 
 The successful restart verifies the complete-file case. The truncated-file result makes validation before assigning live state the highest-priority persistence fix. The bind test explains how startup can print readiness before a server owns a listening socket. The two HRM results reproduce the window lifecycle problem reported at the interactive prompt. No frame-rate or learning performance claims were measured.
 
-## Reproduce
+## Reproduce the Fixed Build
 
-The [Java test harness](FraynixRuntimeProbe.java) uses the local compiled `Asset-Manager` runtime and its dependencies. Identify the classpath with the checkout's Gradle task `:Asset-Manager:printClasspath` and assign it to `$fraynixClasspath`. Set `$probeSource` to the Java file above and `$checkpoint` to the local HyperCortex state. Use JDK 21 executables. The commands below leave the fixture in a temporary directory.
+The [Java test harness](FraynixRuntimeProbe.java) uses the fixed local `Asset-Manager` runtime and its dependencies. Rebuild the local sources before running it. Identify the classpath with the checkout's Gradle task `:Asset-Manager:printClasspath` and assign it to `$fraynixClasspath`. Set `$probeSource` to the Java file above and `$checkpoint` to the local HyperCortex state. Use JDK 21 executables. The commands below leave the fixture in a temporary directory.
 
 ```powershell
 $fixture = Join-Path ([IO.Path]::GetTempPath()) ("fraynix-test-" + [guid]::NewGuid())
@@ -35,6 +53,6 @@ try {
 }
 ```
 
-For the repeatability check, run `cortex-advance` in a fresh directory with a second copy of the original checkpoint. Compare the two output payloads starting at byte 40. For the truncated case, place only the first 48 bytes of the original checkpoint in a separate fixture directory and run `cortex-truncated`. The probe's shutdown hook writes a replacement checkpoint in that directory.
+For the repeatability check, run `cortex-advance` in a fresh directory with a second copy of the original checkpoint. Compare the two output payloads starting at byte 40. For the truncated case, place only the first 48 bytes of the original checkpoint in a separate fixture directory and run `cortex-truncated`. Check that the 48-byte fixture is unchanged after process exit.
 
-Run `FraynixRuntimeProbe port-conflict` with `-Djava.net.preferIPv4Stack=true` before the class name. The probe reserves a temporary loopback port and supplies no remote peers. Run `FraynixRuntimeProbe hrm` on a desktop session. It opens, closes, and relaunches its own test windows.
+Run `FraynixRuntimeProbe port-conflict` and `FraynixRuntimeProbe port-ready` with `-Djava.net.preferIPv4Stack=true` before the class name. The probes use temporary loopback ports and supply no remote peers. Run `FraynixRuntimeProbe hrm` on a desktop session. It opens, closes, and relaunches its own test windows.

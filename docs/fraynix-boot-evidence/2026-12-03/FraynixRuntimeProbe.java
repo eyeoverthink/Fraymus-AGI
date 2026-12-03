@@ -5,18 +5,18 @@ import fraymus.net.AkashicSyncDaemon;
 
 import java.awt.Frame;
 import java.awt.event.WindowEvent;
-import java.io.ByteArrayOutputStream;
 import java.io.DataInputStream;
-import java.io.PrintStream;
+import java.io.UncheckedIOException;
 import java.lang.reflect.Field;
 import java.net.BindException;
 import java.net.InetAddress;
 import java.net.InetSocketAddress;
 import java.net.ServerSocket;
-import java.nio.charset.StandardCharsets;
+import java.net.Socket;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.time.Duration;
+import java.util.Arrays;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.FutureTask;
@@ -37,6 +37,7 @@ public final class FraynixRuntimeProbe {
                 case "cortex-restore" -> restore();
                 case "cortex-truncated" -> truncated();
                 case "port-conflict" -> portConflict();
+                case "port-ready" -> portReady();
                 case "hrm" -> hrm();
                 default -> throw new IllegalArgumentException("Unknown probe");
             }
@@ -54,7 +55,7 @@ public final class FraynixRuntimeProbe {
         require(engine.getCyclesCompleted() == before.cycles, "Initial cycle count differs");
         before.assertMatches(engine);
         engine.executeCycle();
-        engine.saveState();
+        require(engine.saveCheckpoint(), "HyperCortex reported a failed checkpoint save");
         Snapshot after = Snapshot.read();
         require(after.cycles == before.cycles + 1, "One cycle must advance the saved count by one");
         after.assertMatches(engine);
@@ -77,13 +78,16 @@ public final class FraynixRuntimeProbe {
     }
 
     private static void truncated() throws Exception {
-        long size = Files.size(CHECKPOINT);
-        require(size == 48, "Truncation fixture should contain a header and one state value");
+        byte[] suspect = Files.readAllBytes(CHECKPOINT);
+        require(suspect.length == 48, "Truncation fixture should contain a header and one state value");
         HyperCortex engine = HyperCortex.getInstance();
         System.out.printf("truncated checkpoint bytes=%d, runtime cycles=%d%n",
-                size, engine.getCyclesCompleted());
+                suspect.length, engine.getCyclesCompleted());
         require(engine.getCyclesCompleted() == 0,
                 "Truncated checkpoint left its saved cycle count in the runtime");
+        require(!engine.saveCheckpoint(), "Explicit save accepted a rejected checkpoint");
+        require(Arrays.equals(suspect, Files.readAllBytes(CHECKPOINT)), "Rejected checkpoint was modified");
+        require(engine.getStatus().contains("REJECTED"), "Status did not report the rejected checkpoint");
     }
 
     private static void portConflict() throws Exception {
@@ -110,25 +114,40 @@ public final class FraynixRuntimeProbe {
             }
             System.out.println("Dreamscape propagated BindException to its caller");
 
-            PrintStream original = System.out;
-            ByteArrayOutputStream capture = new ByteArrayOutputStream();
-            // The daemon has no peers and binding must fail before it can handle a client.
             AkashicSyncDaemon sync = new AkashicSyncDaemon(null, port);
-            try (PrintStream observer = new PrintStream(capture, true, StandardCharsets.UTF_8)) {
-                System.setOut(observer);
+            try {
                 sync.start();
-                waitFor(() -> capture.toString(StandardCharsets.UTF_8)
-                        .contains("[AKASHIC-SYNC] Server failed on port"), "Akashic bind error");
-                require(sync.isAlive(), "Akashic daemon exited instead of remaining alive");
+                throw new AssertionError("Akashic start accepted an occupied port");
+            } catch (UncheckedIOException expected) {
+                require(expected.getCause() instanceof BindException, "Expected a bind exception");
+                require(!sync.isAlive(), "Akashic daemon started despite bind failure");
+                System.out.println("Akashic start propagated bind failure before starting the daemon");
             } finally {
-                System.setOut(original);
                 sync.shutdown();
-                sync.interrupt();
-                sync.join(2_000);
             }
-            require(!sync.isAlive(), "Akashic test daemon failed to stop");
-            System.out.println("Akashic start returned; server reported bind failure asynchronously");
         }
+    }
+
+    private static void portReady() throws Exception {
+        AkashicSyncDaemon sync = new AkashicSyncDaemon(null, 0);
+        try {
+            sync.start();
+            Field field = AkashicSyncDaemon.class.getDeclaredField("serverSocket");
+            field.setAccessible(true);
+            ServerSocket listener = (ServerSocket) field.get(sync);
+            require(listener.isBound() && listener.getInetAddress().isLoopbackAddress(),
+                    "Akashic start did not bind a loopback socket");
+            try (Socket client = new Socket()) {
+                client.connect(listener.getLocalSocketAddress(), 1000);
+                require(client.isConnected(), "Connection to the listener failed");
+            }
+            require(AkashicSyncDaemon.DEFAULT_PORT == 42101, "Unexpected AkashicSync default port");
+            System.out.println("Akashic was listening on loopback when start returned");
+        } finally {
+            sync.shutdown();
+            sync.join(2_000);
+        }
+        require(!sync.isAlive(), "Akashic test daemon failed to stop");
     }
 
     private static void hrm() throws Exception {
