@@ -45,6 +45,7 @@ public final class FraynixRuntimeProbe {
                 case "port-ready" -> portReady();
                 case "hrm" -> hrm();
                 case "doom-builders" -> doomBuilders();
+                case "llm-builder" -> llmBuilder();
                 default -> throw new IllegalArgumentException("Unknown probe");
             }
             System.out.println("PASS " + args[0]);
@@ -202,7 +203,7 @@ public final class FraynixRuntimeProbe {
         dispatch.setAccessible(true);
         Path doomFile = output.resolve("doom.c");
         Path mapsFile = output.resolve("maps.c");
-        String generated = dispatchAndCapture(dispatch, "builders generate\tDOOM");
+        String generated = invokeAndCapture(dispatch, "builders generate\tDOOM");
         require(generated.contains("Running builder: FrayDoomBuilder"), "Generate alias missed the Doom builder");
         require(generated.contains("FRAY-DOOM SOURCE GENERATED"), "Missing source generation status");
         require(!generated.contains("INSTALLED") && !generated.contains("'doom' to launch"), "Misleading launch status");
@@ -210,25 +211,54 @@ public final class FraynixRuntimeProbe {
         byte[] maps = Files.readAllBytes(mapsFile);
         require(doom.length > 0 && maps.length > 0, "Generated sources should be nonempty");
 
-        String direct = dispatchAndCapture(dispatch, "builders run doom");
+        String direct = invokeAndCapture(dispatch, "builders run doom");
         require(direct.contains("Running builder: FrayDoomBuilder"), "Existing run command missed the Doom builder");
         require(Arrays.equals(doom, Files.readAllBytes(doomFile)), "Generator forms produced different doom.c");
         require(Arrays.equals(maps, Files.readAllBytes(mapsFile)), "Generator forms produced different maps.c");
 
-        String help = dispatchAndCapture(dispatch, "help builders");
+        String help = invokeAndCapture(dispatch, "help builders");
         require(help.contains("builders generate [name]") && help.contains("builders run <name>"), "Builder help is stale");
-        String invalid = dispatchAndCapture(dispatch, "builders generate absent-builder-test");
+        String invalid = invokeAndCapture(dispatch, "builders generate absent-builder-test");
         require(invalid.contains("Unknown builder: absent-builder-test"), "Unknown key reached the core pipeline");
         System.out.printf("both Doom commands wrote identical sources: doom.c=%d bytes, maps.c=%d bytes%n",
                 doom.length, maps.length);
     }
 
-    private static String dispatchAndCapture(Method dispatch, String command) throws Exception {
+    private static void llmBuilder() throws Exception {
+        Path output = Path.of("fraynix_src");
+        require(!Files.exists(output), "Use an empty fixture directory for this generator probe");
+        Method route = FraynixBoot.class.getDeclaredMethod("routeNaturalLanguageRequest", String.class, boolean.class);
+        route.setAccessible(true);
+        Method dispatch = FraynixBoot.class.getDeclaredMethod("executeRoutedCommand", String.class);
+        dispatch.setAccessible(true);
+        String routed = invokeAndCapture(route, "run the llm builder", true);
+        require(routed.contains("[router] BUILDERS -> builders run llm"), "The LLM intent did not select its builder");
+        require(routed.contains("Running builder: FrayLLMBuilder"), "The LLM builder did not execute");
+        require(routed.contains("FRAY-LLM SOURCE GENERATED"), "Missing source generation status");
+        require(!routed.contains("FRAY-LLM INSTALLED") && !routed.contains("Type 'ask"), "Misleading install or launch status");
+        require(routed.contains("use: ai <question>"), "Missing Java shell guidance");
+
+        String[] files = {"math_kernel.c", "transformer.c", "tokenizer.c", "llm.c"};
+        byte[][] sources = new byte[files.length][];
+        for (int i = 0; i < files.length; i++) {
+            sources[i] = Files.readAllBytes(output.resolve(files[i]));
+            require(sources[i].length > 0, "Empty file: " + files[i]);
+        }
+        String direct = invokeAndCapture(dispatch, "builders run llm");
+        require(direct.contains("Running builder: FrayLLMBuilder"), "Direct command missed the LLM builder");
+        for (int i = 0; i < files.length; i++) {
+            require(Arrays.equals(sources[i], Files.readAllBytes(output.resolve(files[i]))),
+                    "Routed and direct commands produced different " + files[i]);
+            System.out.printf("identical through both paths: %s=%d bytes%n", files[i], sources[i].length);
+        }
+    }
+
+    private static String invokeAndCapture(Method entrypoint, Object... args) throws Exception {
         PrintStream original = System.out;
         ByteArrayOutputStream capture = new ByteArrayOutputStream();
         try (PrintStream output = new PrintStream(capture, true, StandardCharsets.UTF_8)) {
             System.setOut(output);
-            require(Boolean.TRUE.equals(dispatch.invoke(null, command)), "Command was not dispatched: " + command);
+            require(Boolean.TRUE.equals(entrypoint.invoke(null, args)), "Command was not dispatched: " + args[0]);
         } finally {
             System.setOut(original);
         }
