@@ -1,0 +1,61 @@
+{
+  "capture": {
+    "lines": 570,
+    "sha256": "59ee94617fe6b89cd56a5d93d3687d761528d16206295a46ceb7f7d53d77032e",
+    "reportedBootMilliseconds": 1774,
+    "reportedKnowledgeBlocks": 2538,
+    "reportedKnowledgeCategories": 4,
+    "akashicSyncBindFailure": true
+  },
+  "statusCapture": {
+    "lines": 200,
+    "sha256": "48f8f1827251af25508f6af499fd986dd44167ee9600f4a7e52390d981d52796",
+    "gravityTicks": 10719,
+    "cortexCycles": 205,
+    "primeCycles": 7693,
+    "indexedBlocks": 2538,
+    "chainEntries": 2617
+  },
+  "hyperCortex": {
+    "cycles": 205,
+    "bytes": 524328,
+    "nodes": 4096,
+    "stateDimensions": 16
+  },
+  "aeonPrime": {
+    "expectedBytes": 2105370,
+    "bytes": 2105837,
+    "dimensions": 4,
+    "cycles": 7693,
+    "simulatedTime": 102.18000000001356,
+    "trailingBytes": 467,
+    "axiom": "sin(x)"
+  },
+  "singularity": {
+    "dimensions": 8192,
+    "bytes": 268435456,
+    "sampledBytes": 4096
+  },
+  "akashic": {
+    "javaSerializationHeaders": 4,
+    "chainLengthCounter": 2617,
+    "blocksAddedCounter": 2617
+  },
+  "bootImage": {
+    "signature": "55-AA",
+    "bytes": 512
+  },
+  "checks": {
+    "promptInCapture": true,
+    "hyperCortexHeaderAndSize": true,
+    "hyperCortexMatchesCapture": true,
+    "aeonPrimeHeaderAndSize": false,
+    "aeonPrimeMatchesCapture": true,
+    "singularityMatrixShapeAndNonzeroSample": true,
+    "akashicSerializationHeaders": true,
+    "genesisBootSectorShape": true,
+    "statusReturnedToPrompt": true,
+    "statusMatchesCheckpointCycles": true,
+    "statusMatchesKnowledgeBlockAndChainCounters": true
+  }
+}

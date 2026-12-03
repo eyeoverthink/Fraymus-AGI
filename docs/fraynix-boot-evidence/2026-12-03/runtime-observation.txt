@@ -1,0 +1,13 @@
+FraynixBoot live observation
+Date: December 3, 2026 (America/Los_Angeles)
+
+Selected JVM frames from jcmd Thread.print
+
+at java.util.Scanner.nextLine(java.base@21.0.10/Scanner.java:1658)
+at fraymus.FraynixBoot.runShell(FraynixBoot.java:983)
+at fraymus.FraynixBoot.main(FraynixBoot.java:942)
+
+at java.net.ServerSocket.accept(java.base@21.0.10/ServerSocket.java:543)
+at fraymus.core.DreamscapeBridge.start(DreamscapeBridge.java:65)
+
+TCP ports in LISTEN state owned by the FraynixBoot process: 7777, 42100
