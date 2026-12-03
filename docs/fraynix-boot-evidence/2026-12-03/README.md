@@ -79,6 +79,13 @@ Line numbers refer to the original pasted capture, including blank lines. Ranges
 | 152–163 | Next-gen status exposes zero instructions, mutations, drift checks, biological reads, and uncaging actions. | These counters establish the idle baseline for later tests. |
 | 164–200 | Prompt returns at line 164. The remainder is blank. | The command completed and the shell was ready for the next input. |
 
+## Exodus and Neuromorphic Runs
+
+The follow-up console capture records two more commands from the same interactive shell.
+
+- **`exodus` wrote the boot sector.** The newly generated file and the earlier Genesis image compare byte for byte. Both are 512 bytes, end in `55 AA`, and hash to `bd08549ba4c7c7e7723a33fe963691ddccf7f4655ff5bfe3b217360ff4a1ffb7` (SHA-256). This matches the generator's fixed payload, despite the console's matrix translation message. The comparison verifies the generated artifact. Booting it on hardware or in a VM remains untested.
+- **`neuromorphic` reached the renderer and its render thread failed.** The capture reports `IllegalStateException: Component must have a valid peer` from `BufferStrategy.getDrawGraphics` at `HrmNeuromorphic.java:360`. The main shell remained active and the live JVM no longer showed the HRM renderer thread. The window uses `DISPOSE_ON_CLOSE` and the render loop runs indefinitely. Losing the native canvas surface while the renderer is running is consistent with the stack, although the exact trigger was not captured. A targeted follow-up would verify window open, close, and relaunch, and check that each render thread exits with its window.
+
 ## Source and Reproduction
 
 The running process used the existing local build under `Asset-Manager`. Source references below identify files inspected in local checkout `d70e050e77dbcedb9c0686d3d0285955875d2c5a`. The running class was prebuilt and this session did not reproduce its build. The public repository's base, `cd357534`, contains the project's benchmark and design materials. The Java implementation and state files used for this audit are local.
@@ -90,6 +97,7 @@ The running process used the existing local build under `Asset-Manager`. Source 
 | AEON state formats | `neural/AeonCore.java:687–738`, `neural/AeonSingularity.java:452–528` |
 | Akashic counters | `knowledge/AkashicRecord.java:215–234`, `knowledge/AkashicRecord.java:256–266`, `knowledge/AkashicRecord.java:318–320` |
 | Boot image output | `os/FrayFSBuilder.java:240–281` |
+| Neuromorphic window and render loop | `neural/HrmNeuromorphic.java:78–89`, `neural/HrmNeuromorphic.java:174–195`, `neural/HrmNeuromorphic.java:288–290`, `neural/HrmNeuromorphic.java:359–365` |
 | Port conflict | `core/DreamscapeBridge.java:27`, `core/DreamscapeBridge.java:53–65`, `FraynixBoot.java:723–744`, `net/AkashicSyncDaemon.java:68–80` |
 | Simulated connection | `neural/NeuroplatformInterface.java:83–87` |
 
