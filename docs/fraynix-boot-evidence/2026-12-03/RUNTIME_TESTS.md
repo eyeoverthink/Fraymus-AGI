@@ -16,6 +16,14 @@ The local changes stage and atomically replace complete HyperCortex checkpoints.
 
 The GitHub draft contains the evidence and test harness. The production Java files remain in the local Fraynix checkout. AEON Prime's extra checkpoint bytes remain a separate finding from the boot audit.
 
+## Doom Builder Generation
+
+The initial interactive run rejected `builders generate doom` and accepted `builders run doom`. The resulting `fraynix_src/doom.c` and `fraynix_src/maps.c` were 10,545 and 1,748 bytes respectively. The local command fix accepts `builders generate [name]`, preserves the full pipeline when the name is omitted, and uses the same named-builder dispatch as `builders run <name>`.
+
+The isolated `doom-builders` probe passed against the modified Java classes. It verified both spellings, their byte-identical C outputs, the usage shown by `help builders`, and handling of an unknown builder key. Both output files also matched the initial interactive run byte for byte. The original files were unchanged.
+
+The builder reports source generation. The inspected kernel build script compiles `kernel.c` and does not include the Doom source. The Java shell exposes the generator, and no `doom` launch command was found in that shell. A compiled or playable Doom build remains unverified.
+
 ## Before Local Fixes
 
 The December 3, 2026 follow-up ran the existing Java 21 build against isolated fixtures. The live HyperCortex checkpoint had the same SHA-256 before and after the tests. Every state comparison below uses exact floating-point bit patterns.
@@ -56,3 +64,5 @@ try {
 For the repeatability check, run `cortex-advance` in a fresh directory with a second copy of the original checkpoint. Compare the two output payloads starting at byte 40. For the truncated case, place only the first 48 bytes of the original checkpoint in a separate fixture directory and run `cortex-truncated`. Check that the 48-byte fixture is unchanged after process exit.
 
 Run `FraynixRuntimeProbe port-conflict` and `FraynixRuntimeProbe port-ready` with `-Djava.net.preferIPv4Stack=true` before the class name. The probes use temporary loopback ports and supply no remote peers. Run `FraynixRuntimeProbe hrm` on a desktop session. It opens, closes, and relaunches its own test windows.
+
+Run `java -cp $probeClasspath FraynixRuntimeProbe doom-builders` from an empty fixture directory. It generates the two C files under that directory's `fraynix_src`.
