@@ -113,4 +113,4 @@ It reads file prefixes and lengths and emits JSON with the source log hash and i
 
 The best-supported result is a running Java cognitive-system prototype with several distinct persistence mechanisms. The checkpoint sizes and counters establish useful engineering baselines for restart tests. They do not measure reasoning quality, validate a security guarantee, or establish hardware behavior.
 
-The most valuable next evidence is an isolated round trip on copies of the checkpoints. Capture a baseline, apply one deterministic HyperCortex cycle, save, restart, and check that the exact expected counter and state vector reappear. A separate test should exercise the two TCP services and verify that the UI reports their actual bind results. After those checks, measure one benign task per engine with a fixture, expected output, and repeatable timing.
+The isolated follow-up confirmed an exact HyperCortex restart on a complete file. It also reproduced three failure conditions, including a truncated file being rewritten with a mix of restored and freshly initialized values. [Runtime test results](RUNTIME_TESTS.md)
