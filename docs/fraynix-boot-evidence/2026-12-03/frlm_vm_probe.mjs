@@ -25,10 +25,10 @@ const expect = async (expected) => {
     assert.ok(await guest.wait_until_vga_screen_contains(expected, { timeout_msec: 8_000 }),
         "Guest console did not show " + expected);
 };
-const command = async (input, expected) => {
+const command = async (input, expected, description = expected) => {
     guest.keyboard_send_text(input + "\n");
     await expect(expected);
-    process.stdout.write("fray> " + input + "\n" + expected + "\n");
+    process.stdout.write("fray> " + input + "\n" + description + "\n");
 };
 
 await new Promise((resolve, reject) => {
@@ -46,7 +46,11 @@ try {
     } else {
         await command("ask hi", "No native model loaded. Use: load demo");
         await command("load demo", "Loaded FRLM demo model (synthetic test weights).");
+        await command("load missing", "Available embedded model: demo. Usage: load demo");
+        await command("ask xxxxxxxxxxxxxxxx", "Prompt exceeds the native model context.");
         await command("ask hi", "Fraymus: OK");
+        await command("ask OK", [/^Fraymus:$/, /^$/, /^fray>$/],
+            "Fraymus: (end of sequence, no visible token; prompt returned)");
     }
 } finally {
     await guest.destroy();

@@ -46,6 +46,10 @@ Fraymus: OK
 
 The tests ran in temporary directories and preserved the existing generated files. The v86 test loads the Multiboot ELF directly with emulated VGA and keyboard. A GRUB ISO, physical hardware boot, FrayFS model-file loading, and trained model quality remain outside this verification.
 
+### Prompt and Error Handling Retest
+
+Two fresh v86 instances completed the same sequence against the previously linked demo kernel. After loading the demo, the guest rejected the unknown model name `missing` and rejected a 16-character prompt that exceeded the model's context once the start token was counted. The next `ask hi` still returned `OK`, confirming that the previous model remained usable. `ask OK` instead produced no visible token, and the harness verified that the shell returned to its prompt. This matches the synthetic model's immediate end-of-sequence behavior.
+
 ### Reproduce the Native Demo
 
 After rebuilding the Java application, run `builders run llm` and `builders run shell` in the same output directory. The generated `compile.sh` enables the native LLM when `llm_demo_model.h` is present. For a comparable Multiboot ELF without packaging an ISO, assemble and link from the generated `fraynix_src` directory.
