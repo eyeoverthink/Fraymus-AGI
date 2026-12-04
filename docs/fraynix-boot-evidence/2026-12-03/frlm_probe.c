@@ -38,7 +38,7 @@ int main(void) {
     cmd_ask("hi");
     expect("No native model loaded.");
     cmd_load_model("demo.bin");
-    expect("Available embedded model: demo.");
+    expect("Usage: load demo | load module");
     cmd_load_model("demo");
     expect("Loaded FRLM demo model (synthetic test weights).");
     assert(config.n_heads == 2 && config.n_kv_heads == 1);

@@ -63,6 +63,23 @@ zig ld.lld -m elf_i386 --no-undefined -T linker.ld boot-demo.o kernel-demo.elf.o
 
 Run `node frlm_vm_probe.mjs <v86 package directory> <seabios.bin> <vgabios.bin> <fraynix-demo.bin>` with [v86](https://github.com/copy/v86) and its BIOS ROMs. Omit the define in both build commands and pass `base` as the final probe argument to check the baseline shell. For the standalone C checks, run `tcc -I fraynix_src -run frlm_probe.c` from the generator output parent with the probe path adjusted to its actual location.
 
+## External FRLM Boot Module
+
+The native shell now accepts `load module`. FrayShell passes the first Multiboot v1 module to the same FRLM validator used for `load demo`. The additional file is supplied by the bootloader and the kernel stays unchanged between model selections.
+
+| Guest configuration | Verified result |
+| --- | --- |
+| Demo-enabled kernel without a boot module | `load module` reports that no module was supplied. `load demo` still gives `Fraymus: OK` for `ask hi`. |
+| Same kernel with an external 866-byte FRLM fixture | After `load demo`, `ask hi` gives `OK`. After `load module`, the same prompt gives `READY`. |
+| Same kernel with the final byte removed from the fixture | `load module` reports failed validation. The previously loaded demo still gives `OK`. |
+| Base kernel | Boots without the optional LLM commands. |
+
+The matched kernel SHA-256 before and after the demo-enabled runs confirms that the emulator received the same ELF each time. Both fresh kernel variants compiled, assembled, and linked. The hosted C regression probe passed again. The two fixture files are independently written by [the FRLM fixture script](frlm_module_fixture.mjs). This verifies separately supplied synthetic weights, with trained weights still untested.
+
+To repeat the guest tests, generate a model with `node frlm_module_fixture.mjs external.frlm`, or add `invalid` after the filename to create the truncated variant. Run [the VM probe](frlm_vm_probe.mjs) with mode `module` or `invalid-module`, followed by the path to the matching fixture. The v86 test supplies the file as its Multiboot module through the emulator's initrd input.
+
+For the generated GRUB path, set `FRAY_LLM_MODEL=/path/to/external.frlm` when running `./compile.sh` from the generated source directory. The script stages the input in a fresh ISO directory and the GRUB menu loads it as a module. The shell script passed syntax checking. GRUB ISO creation and a GRUB boot remain unverified.
+
 ## LLM Builder Routing and Generation
 
 The prompt `run the llm builder` selected `builders run llm` and reached the registered Java builder. The isolated `llm-builder` probe exercised the prompt through FraynixBoot's natural-language entry point and then ran the direct command. Both produced identical bytes, matching the user's interactive run. The existing files were unchanged.
