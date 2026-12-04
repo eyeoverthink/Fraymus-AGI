@@ -238,7 +238,7 @@ public final class FraynixRuntimeProbe {
         require(!routed.contains("FRAY-LLM INSTALLED") && !routed.contains("Type 'ask"), "Misleading install or launch status");
         require(routed.contains("use: ai <question>"), "Missing Java shell guidance");
 
-        String[] files = {"math_kernel.c", "transformer.c", "tokenizer.c", "llm.c"};
+        String[] files = {"math_kernel.c", "transformer.c", "tokenizer.c", "llm.c", "llm_demo_model.h"};
         byte[][] sources = new byte[files.length][];
         for (int i = 0; i < files.length; i++) {
             sources[i] = Files.readAllBytes(output.resolve(files[i]));

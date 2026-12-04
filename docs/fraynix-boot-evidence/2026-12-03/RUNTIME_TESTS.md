@@ -24,6 +24,41 @@ The isolated `doom-builders` probe passed against the modified Java classes. It 
 
 The builder reports source generation. The inspected kernel build script compiles `kernel.c` and does not include the Doom source. The Java shell exposes the generator, and no `doom` launch command was found in that shell. A compiled or playable Doom build remains unverified.
 
+## Native FRLM Demo
+
+FrayLLM now generates an 863-byte synthetic model as the C header `llm_demo_model.h`. FrayShell uses that header as the marker to compile its optional native LLM commands. The FRLM v1 loader validates the header, dimensions, vocabulary, exact payload length, and finite weights before replacing the active model. The tokenizer and generator enforce the model's context limit. This test model exists to provide a predictable token sequence for verification.
+
+| Test | Verified result |
+| --- | --- |
+| Java routing and generator | The routed request and the direct LLM builder command produced byte-identical outputs across all five generated files. |
+| Host C smoke test | [The TinyCC probe](frlm_probe.c) produced `OK` from the demo and `hi` after a test weight change. It also checked the context boundary, rejected all 863 prefixes shorter than the complete model, and confirmed that a failed model load preserved the previous model. |
+| Freestanding build | Zig 0.15.2 and NASM 2.16.03 compiled, assembled, and linked both the base and demo kernels as ELF32 x86. Each contains its Multiboot header at offset 4,096. |
+| Actual guest commands | [The v86 probe](frlm_vm_probe.mjs) booted both ELF files. The base kernel reported `ask hi` as unknown. The demo kernel declined inference before load, loaded the model, and then printed `Fraymus: OK` from `ask hi`. |
+
+```text
+fray> ask hi
+No native model loaded. Use: load demo
+fray> load demo
+Loaded FRLM demo model (synthetic test weights).
+fray> ask hi
+Fraymus: OK
+```
+
+The tests ran in temporary directories and preserved the existing generated files. The v86 test loads the Multiboot ELF directly with emulated VGA and keyboard. A GRUB ISO, physical hardware boot, FrayFS model-file loading, and trained model quality remain outside this verification.
+
+### Reproduce the Native Demo
+
+After rebuilding the Java application, run `builders run llm` and `builders run shell` in the same output directory. The generated `compile.sh` enables the native LLM when `llm_demo_model.h` is present. For a comparable Multiboot ELF without packaging an ISO, assemble and link from the generated `fraynix_src` directory.
+
+```sh
+nasm -DFRAY_ENABLE_LLM -f elf32 boot.asm -o boot-demo.o
+zig cc -target x86-freestanding -std=gnu99 -ffreestanding -mno-sse -O2 \
+  -DFRAY_ENABLE_LLM -c kernel.c -o kernel-demo.elf.o
+zig ld.lld -m elf_i386 --no-undefined -T linker.ld boot-demo.o kernel-demo.elf.o -o fraynix-demo.bin
+```
+
+Run `node frlm_vm_probe.mjs <v86 package directory> <seabios.bin> <vgabios.bin> <fraynix-demo.bin>` with [v86](https://github.com/copy/v86) and its BIOS ROMs. Omit the define in both build commands and pass `base` as the final probe argument to check the baseline shell. For the standalone C checks, run `tcc -I fraynix_src -run frlm_probe.c` from the generator output parent with the probe path adjusted to its actual location.
+
 ## LLM Builder Routing and Generation
 
 The prompt `run the llm builder` selected `builders run llm` and reached the registered Java builder. The isolated `llm-builder` probe exercised the prompt through FraynixBoot's natural-language entry point and then ran the direct command. Both produced identical bytes, matching the user's interactive run. The existing files were unchanged.
@@ -35,7 +70,7 @@ The prompt `run the llm builder` selected `builders run llm` and reached the reg
 | `tokenizer.c` | 2,408 |
 | `llm.c` | 7,495 |
 
-The updated banner reports source generation and points Java-shell users to `ai <question>`. Native `cmd_ask` is defined in `llm.c`, but the current kernel build leaves that file out. The model loader reads a header and allocates runtime buffers without assigning the transformer weight pointers or initializing the tokenizer vocabulary. Its initialization message therefore cannot establish that the model is ready. The Java builder probe ran without exercising native C inference or a trained model.
+At this earlier verification point, the banner was corrected to report source generation and point Java-shell users to `ai <question>`. The kernel build excluded `llm.c`, and the loader read a header and allocated runtime buffers without assigning the transformer weight pointers or initializing the tokenizer vocabulary. The native demo follow-up above tests those paths with synthetic weights.
 
 ## Before Local Fixes
 
@@ -80,4 +115,4 @@ Run `FraynixRuntimeProbe port-conflict` and `FraynixRuntimeProbe port-ready` wit
 
 Run `java -cp $probeClasspath FraynixRuntimeProbe doom-builders` from an empty fixture directory. It generates the two C files under that directory's `fraynix_src`.
 
-Run `java -cp $probeClasspath FraynixRuntimeProbe llm-builder` from a separate empty fixture directory. It verifies the four generated sources through both the natural-language route and the direct builder command.
+Run `java -cp $probeClasspath FraynixRuntimeProbe llm-builder` from a separate empty fixture directory. It compares the generated sources and model header through both the natural-language route and the direct builder command.
