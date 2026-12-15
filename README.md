@@ -2,6 +2,15 @@
 
 **Autonomous Emergent Ontological Network - Single Page Web Application**
 
+<!-- status-2026-12-14:start -->
+## Current status (Dec 14, 2026)
+
+- **What it is:** The FRAYMUS AGI System, a single-page web application (Autonomous Emergent Ontological Network).
+- **Live / maintained:** Maintained as a repo, no hosted site.
+- **Just merged:** #2, docs-only record of the FraynixBoot v17.0 boot evidence from Dec 3, 2026.
+- **Open PRs pending:** None.
+<!-- status-2026-12-14:end -->
+
 [![HTML](https://img.shields.io/badge/HTML5-E34F26.svg)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Phi](https://img.shields.io/badge/φ-Harmonic-9B59B6.svg)]()
