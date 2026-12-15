@@ -1,0 +1,771 @@
+Capture	Line	Area	Interpretation
+boot	1	Banner, module count, dependency claim	A version and a printed module count. Java, Gradle-resolved libraries, and optional Ollama service are part of this launch environment.
+boot	2	Banner, module count, dependency claim	A version and a printed module count. Java, Gradle-resolved libraries, and optional Ollama service are part of this launch environment.
+boot	3	Banner, module count, dependency claim	A version and a printed module count. Java, Gradle-resolved libraries, and optional Ollama service are part of this launch environment.
+boot	4	Banner, module count, dependency claim	A version and a printed module count. Java, Gradle-resolved libraries, and optional Ollama service are part of this launch environment.
+boot	5	Banner, module count, dependency claim	A version and a printed module count. Java, Gradle-resolved libraries, and optional Ollama service are part of this launch environment.
+boot	6	Banner, module count, dependency claim	A version and a printed module count. Java, Gradle-resolved libraries, and optional Ollama service are part of this launch environment.
+boot	7	Banner, module count, dependency claim	A version and a printed module count. Java, Gradle-resolved libraries, and optional Ollama service are part of this launch environment.
+boot	8	Banner, module count, dependency claim	A version and a printed module count. Java, Gradle-resolved libraries, and optional Ollama service are part of this launch environment.
+boot	9	Banner, module count, dependency claim	A version and a printed module count. Java, Gradle-resolved libraries, and optional Ollama service are part of this launch environment.
+boot	10	Banner, module count, dependency claim	A version and a printed module count. Java, Gradle-resolved libraries, and optional Ollama service are part of this launch environment.
+boot	11	Banner, module count, dependency claim	A version and a printed module count. Java, Gradle-resolved libraries, and optional Ollama service are part of this launch environment.
+boot	12	Banner, module count, dependency claim	A version and a printed module count. Java, Gradle-resolved libraries, and optional Ollama service are part of this launch environment.
+boot	13	Banner, module count, dependency claim	A version and a printed module count. Java, Gradle-resolved libraries, and optional Ollama service are part of this launch environment.
+boot	14	Phi constants and 0.7569 score	Boot computes numeric constants. The score comes from a formula in the banner path and has no behavioral calibration in this run.
+boot	15	Phi constants and 0.7569 score	Boot computes numeric constants. The score comes from a formula in the banner path and has no behavioral calibration in this run.
+boot	16	Phi constants and 0.7569 score	Boot computes numeric constants. The score comes from a formula in the banner path and has no behavioral calibration in this run.
+boot	17	Phi constants and 0.7569 score	Boot computes numeric constants. The score comes from a formula in the banner path and has no behavioral calibration in this run.
+boot	18	Phi constants and 0.7569 score	Boot computes numeric constants. The score comes from a formula in the banner path and has no behavioral calibration in this run.
+boot	19	Phi constants and 0.7569 score	Boot computes numeric constants. The score comes from a formula in the banner path and has no behavioral calibration in this run.
+boot	20	Phi constants and 0.7569 score	Boot computes numeric constants. The score comes from a formula in the banner path and has no behavioral calibration in this run.
+boot	21	FrayFS mounted with seven files	The boot path writes seven entries to a Java map-backed virtual filesystem. The count is distinct from a disk image mount.
+boot	22	FrayFS mounted with seven files	The boot path writes seven entries to a Java map-backed virtual filesystem. The count is distinct from a disk image mount.
+boot	23	FrayFS mounted with seven files	The boot path writes seven entries to a Java map-backed virtual filesystem. The count is distinct from a disk image mount.
+boot	24	Gravity and fusion engines online	Simulated engine loops report startup. No collision outcome or physical measurement appears in these lines.
+boot	25	Gravity and fusion engines online	Simulated engine loops report startup. No collision outcome or physical measurement appears in these lines.
+boot	26	Gravity and fusion engines online	Simulated engine loops report startup. No collision outcome or physical measurement appears in these lines.
+boot	27	Gravity and fusion engines online	Simulated engine loops report startup. No collision outcome or physical measurement appears in these lines.
+boot	28	Gravity and fusion engines online	Simulated engine loops report startup. No collision outcome or physical measurement appears in these lines.
+boot	29	Gravity and fusion engines online	Simulated engine loops report startup. No collision outcome or physical measurement appears in these lines.
+boot	30	Gravity and fusion engines online	Simulated engine loops report startup. No collision outcome or physical measurement appears in these lines.
+boot	31	Gravity and fusion engines online	Simulated engine loops report startup. No collision outcome or physical measurement appears in these lines.
+boot	32	Gravity and fusion engines online	Simulated engine loops report startup. No collision outcome or physical measurement appears in these lines.
+boot	33	Spatial registry	Empty registry and first generation are reported. Node tracking with populated data remains a separate test.
+boot	34	Spatial registry	Empty registry and first generation are reported. Node tracking with populated data remains a separate test.
+boot	35	Spatial registry	Empty registry and first generation are reported. Node tracking with populated data remains a separate test.
+boot	36	Spatial registry	Empty registry and first generation are reported. Node tracking with populated data remains a separate test.
+boot	37	Spatial registry	Empty registry and first generation are reported. Node tracking with populated data remains a separate test.
+boot	38	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	39	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	40	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	41	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	42	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	43	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	44	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	45	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	46	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	47	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	48	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	49	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	50	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	51	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	52	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	53	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	54	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	55	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	56	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	57	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	58	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	59	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	60	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	61	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	62	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	63	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	64	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	65	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	66	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	67	Ollama, Gemma, compute context, OpenClaw connectors	The capture reports successful local Ollama connectivity and model registration. A measured inference or tool call would require a separate request and result.
+boot	68	Optional integrations	The capture lists Claude, Claude Code, and SpeechBrain as uninitialized.
+boot	69	Optional integrations	The capture lists Claude, Claude Code, and SpeechBrain as uninitialized.
+boot	70	Optional integrations	The capture lists Claude, Claude Code, and SpeechBrain as uninitialized.
+boot	71	Optional integrations	The capture lists Claude, Claude Code, and SpeechBrain as uninitialized.
+boot	72	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	73	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	74	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	75	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	76	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	77	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	78	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	79	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	80	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	81	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	82	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	83	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	84	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	85	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	86	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	87	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	88	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	89	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	90	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	91	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	92	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	93	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	94	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	95	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	96	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	97	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	98	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	99	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	100	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	101	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	102	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	103	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	104	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	105	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	106	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	107	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	108	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	109	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	110	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	111	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	112	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	113	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	114	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	115	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	116	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	117	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	118	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	119	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	120	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	121	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	122	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	123	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	124	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	125	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	126	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	127	Model discovery and registration	The summary reports 19 discovered, 17 newly registered, zero absorbed. Registry labels do not establish per-model inference or training.
+boot	128	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	129	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	130	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	131	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	132	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	133	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	134	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	135	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	136	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	137	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	138	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	139	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	140	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	141	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	142	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	143	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	144	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	145	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	146	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	147	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	148	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	149	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	150	FrayCL and Babel Router	CPU context and router backends initialized. The advertised resource values and available adapters are configuration/telemetry.
+boot	151	Knowledge store and absorbers	Loader reports 2,538 blocks across four categories. The absorber lines establish readiness, and contain no ingestion result.
+boot	152	Knowledge store and absorbers	Loader reports 2,538 blocks across four categories. The absorber lines establish readiness, and contain no ingestion result.
+boot	153	Knowledge store and absorbers	Loader reports 2,538 blocks across four categories. The absorber lines establish readiness, and contain no ingestion result.
+boot	154	Knowledge store and absorbers	Loader reports 2,538 blocks across four categories. The absorber lines establish readiness, and contain no ingestion result.
+boot	155	Knowledge store and absorbers	Loader reports 2,538 blocks across four categories. The absorber lines establish readiness, and contain no ingestion result.
+boot	156	Knowledge store and absorbers	Loader reports 2,538 blocks across four categories. The absorber lines establish readiness, and contain no ingestion result.
+boot	157	Knowledge store and absorbers	Loader reports 2,538 blocks across four categories. The absorber lines establish readiness, and contain no ingestion result.
+boot	158	Knowledge store and absorbers	Loader reports 2,538 blocks across four categories. The absorber lines establish readiness, and contain no ingestion result.
+boot	159	Dreamscape	The startup path launches a bridge thread. A live thread inspection confirms the TCP listener. No generated video or recognition result appears in the capture.
+boot	160	Dreamscape	The startup path launches a bridge thread. A live thread inspection confirms the TCP listener. No generated video or recognition result appears in the capture.
+boot	161	Dreamscape	The startup path launches a bridge thread. A live thread inspection confirms the TCP listener. No generated video or recognition result appears in the capture.
+boot	162	Dreamscape	The startup path launches a bridge thread. A live thread inspection confirms the TCP listener. No generated video or recognition result appears in the capture.
+boot	163	Dreamscape	The startup path launches a bridge thread. A live thread inspection confirms the TCP listener. No generated video or recognition result appears in the capture.
+boot	164	Dreamscape	The startup path launches a bridge thread. A live thread inspection confirms the TCP listener. No generated video or recognition result appears in the capture.
+boot	165	Dreamscape	The startup path launches a bridge thread. A live thread inspection confirms the TCP listener. No generated video or recognition result appears in the capture.
+boot	166	Dreamscape	The startup path launches a bridge thread. A live thread inspection confirms the TCP listener. No generated video or recognition result appears in the capture.
+boot	167	Dreamscape	The startup path launches a bridge thread. A live thread inspection confirms the TCP listener. No generated video or recognition result appears in the capture.
+boot	168	HyperCortex	Loader reports 4,096 nodes restored. Checkpoint layout and cycle counter cross-check against the status panel.
+boot	169	HyperCortex	Loader reports 4,096 nodes restored. Checkpoint layout and cycle counter cross-check against the status panel.
+boot	170	HyperCortex	Loader reports 4,096 nodes restored. Checkpoint layout and cycle counter cross-check against the status panel.
+boot	171	HyperCortex	Loader reports 4,096 nodes restored. Checkpoint layout and cycle counter cross-check against the status panel.
+boot	172	HyperCortex	Loader reports 4,096 nodes restored. Checkpoint layout and cycle counter cross-check against the status panel.
+boot	173	HyperCortex	Loader reports 4,096 nodes restored. Checkpoint layout and cycle counter cross-check against the status panel.
+boot	174	HyperCortex	Loader reports 4,096 nodes restored. Checkpoint layout and cycle counter cross-check against the status panel.
+boot	175	HyperCortex	Loader reports 4,096 nodes restored. Checkpoint layout and cycle counter cross-check against the status panel.
+boot	176	HyperCortex	Loader reports 4,096 nodes restored. Checkpoint layout and cycle counter cross-check against the status panel.
+boot	177	HyperCortex	Loader reports 4,096 nodes restored. Checkpoint layout and cycle counter cross-check against the status panel.
+boot	178	HyperCortex	Loader reports 4,096 nodes restored. Checkpoint layout and cycle counter cross-check against the status panel.
+boot	179	AEON Prime	Restore header agrees with the capture. Adaptive dynamics and symbolic facilities are initialization claims here. The file-length exception is recorded above.
+boot	180	AEON Prime	Restore header agrees with the capture. Adaptive dynamics and symbolic facilities are initialization claims here. The file-length exception is recorded above.
+boot	181	AEON Prime	Restore header agrees with the capture. Adaptive dynamics and symbolic facilities are initialization claims here. The file-length exception is recorded above.
+boot	182	AEON Prime	Restore header agrees with the capture. Adaptive dynamics and symbolic facilities are initialization claims here. The file-length exception is recorded above.
+boot	183	AEON Prime	Restore header agrees with the capture. Adaptive dynamics and symbolic facilities are initialization claims here. The file-length exception is recorded above.
+boot	184	AEON Prime	Restore header agrees with the capture. Adaptive dynamics and symbolic facilities are initialization claims here. The file-length exception is recorded above.
+boot	185	AEON Prime	Restore header agrees with the capture. Adaptive dynamics and symbolic facilities are initialization claims here. The file-length exception is recorded above.
+boot	186	AEON Prime	Restore header agrees with the capture. Adaptive dynamics and symbolic facilities are initialization claims here. The file-length exception is recorded above.
+boot	187	AEON Prime	Restore header agrees with the capture. Adaptive dynamics and symbolic facilities are initialization claims here. The file-length exception is recorded above.
+boot	188	AEON Prime	Restore header agrees with the capture. Adaptive dynamics and symbolic facilities are initialization claims here. The file-length exception is recorded above.
+boot	189	AEON Prime	Restore header agrees with the capture. Adaptive dynamics and symbolic facilities are initialization claims here. The file-length exception is recorded above.
+boot	190	AEON Prime	Restore header agrees with the capture. Adaptive dynamics and symbolic facilities are initialization claims here. The file-length exception is recorded above.
+boot	191	AEON Prime	Restore header agrees with the capture. Adaptive dynamics and symbolic facilities are initialization claims here. The file-length exception is recorded above.
+boot	192	AEON Prime	Restore header agrees with the capture. Adaptive dynamics and symbolic facilities are initialization claims here. The file-length exception is recorded above.
+boot	193	Singularity	Matrix load reported and file shape cross-checked. Vocabulary size is zero at boot.
+boot	194	Singularity	Matrix load reported and file shape cross-checked. Vocabulary size is zero at boot.
+boot	195	Singularity	Matrix load reported and file shape cross-checked. Vocabulary size is zero at boot.
+boot	196	Singularity	Matrix load reported and file shape cross-checked. Vocabulary size is zero at boot.
+boot	197	Singularity	Matrix load reported and file shape cross-checked. Vocabulary size is zero at boot.
+boot	198	Singularity	Matrix load reported and file shape cross-checked. Vocabulary size is zero at boot.
+boot	199	Singularity	Matrix load reported and file shape cross-checked. Vocabulary size is zero at boot.
+boot	200	Singularity	Matrix load reported and file shape cross-checked. Vocabulary size is zero at boot.
+boot	201	Singularity	Matrix load reported and file shape cross-checked. Vocabulary size is zero at boot.
+boot	202	Singularity	Matrix load reported and file shape cross-checked. Vocabulary size is zero at boot.
+boot	203	AUBO	Ledger subsystem initialized. The status report shows height zero. No multi-peer replication outcome appears.
+boot	204	AUBO	Ledger subsystem initialized. The status report shows height zero. No multi-peer replication outcome appears.
+boot	205	AUBO	Ledger subsystem initialized. The status report shows height zero. No multi-peer replication outcome appears.
+boot	206	AUBO	Ledger subsystem initialized. The status report shows height zero. No multi-peer replication outcome appears.
+boot	207	AUBO	Ledger subsystem initialized. The status report shows height zero. No multi-peer replication outcome appears.
+boot	208	AUBO	Ledger subsystem initialized. The status report shows height zero. No multi-peer replication outcome appears.
+boot	209	AUBO	Ledger subsystem initialized. The status report shows height zero. No multi-peer replication outcome appears.
+boot	210	Tachyon	Three seed bindings are printed. Query count remains zero. Performance and physical interpretations require independent evidence.
+boot	211	Tachyon	Three seed bindings are printed. Query count remains zero. Performance and physical interpretations require independent evidence.
+boot	212	Tachyon	Three seed bindings are printed. Query count remains zero. Performance and physical interpretations require independent evidence.
+boot	213	Tachyon	Three seed bindings are printed. Query count remains zero. Performance and physical interpretations require independent evidence.
+boot	214	Tachyon	Three seed bindings are printed. Query count remains zero. Performance and physical interpretations require independent evidence.
+boot	215	Tachyon	Three seed bindings are printed. Query count remains zero. Performance and physical interpretations require independent evidence.
+boot	216	Tachyon	Three seed bindings are printed. Query count remains zero. Performance and physical interpretations require independent evidence.
+boot	217	Tachyon	Three seed bindings are printed. Query count remains zero. Performance and physical interpretations require independent evidence.
+boot	218	Tachyon	Three seed bindings are printed. Query count remains zero. Performance and physical interpretations require independent evidence.
+boot	219	Tachyon	Three seed bindings are printed. Query count remains zero. Performance and physical interpretations require independent evidence.
+boot	220	Tachyon	Three seed bindings are printed. Query count remains zero. Performance and physical interpretations require independent evidence.
+boot	221	Kronos	Seed associations and one sequence are initialized. The capture has zero analogies and no instruction-level timing measurement.
+boot	222	Kronos	Seed associations and one sequence are initialized. The capture has zero analogies and no instruction-level timing measurement.
+boot	223	Kronos	Seed associations and one sequence are initialized. The capture has zero analogies and no instruction-level timing measurement.
+boot	224	Kronos	Seed associations and one sequence are initialized. The capture has zero analogies and no instruction-level timing measurement.
+boot	225	Kronos	Seed associations and one sequence are initialized. The capture has zero analogies and no instruction-level timing measurement.
+boot	226	Kronos	Seed associations and one sequence are initialized. The capture has zero analogies and no instruction-level timing measurement.
+boot	227	Kronos	Seed associations and one sequence are initialized. The capture has zero analogies and no instruction-level timing measurement.
+boot	228	Kronos	Seed associations and one sequence are initialized. The capture has zero analogies and no instruction-level timing measurement.
+boot	229	Kronos	Seed associations and one sequence are initialized. The capture has zero analogies and no instruction-level timing measurement.
+boot	230	Kronos	Seed associations and one sequence are initialized. The capture has zero analogies and no instruction-level timing measurement.
+boot	231	Kronos	Seed associations and one sequence are initialized. The capture has zero analogies and no instruction-level timing measurement.
+boot	232	Kronos	Seed associations and one sequence are initialized. The capture has zero analogies and no instruction-level timing measurement.
+boot	233	Kronos	Seed associations and one sequence are initialized. The capture has zero analogies and no instruction-level timing measurement.
+boot	234	Kronos	Seed associations and one sequence are initialized. The capture has zero analogies and no instruction-level timing measurement.
+boot	235	Kronos	Seed associations and one sequence are initialized. The capture has zero analogies and no instruction-level timing measurement.
+boot	236	Omniscience	The subsystem prints seed bindings and a sequence. No dream output or quality result is shown.
+boot	237	Omniscience	The subsystem prints seed bindings and a sequence. No dream output or quality result is shown.
+boot	238	Omniscience	The subsystem prints seed bindings and a sequence. No dream output or quality result is shown.
+boot	239	Omniscience	The subsystem prints seed bindings and a sequence. No dream output or quality result is shown.
+boot	240	Omniscience	The subsystem prints seed bindings and a sequence. No dream output or quality result is shown.
+boot	241	Omniscience	The subsystem prints seed bindings and a sequence. No dream output or quality result is shown.
+boot	242	Omniscience	The subsystem prints seed bindings and a sequence. No dream output or quality result is shown.
+boot	243	Omniscience	The subsystem prints seed bindings and a sequence. No dream output or quality result is shown.
+boot	244	Omniscience	The subsystem prints seed bindings and a sequence. No dream output or quality result is shown.
+boot	245	Omniverse and identity label	In-process bridge linkage is reported. A displayed identity label does not establish biometric enrollment, ownership, or authentication accuracy.
+boot	246	Omniverse and identity label	In-process bridge linkage is reported. A displayed identity label does not establish biometric enrollment, ownership, or authentication accuracy.
+boot	247	Omniverse and identity label	In-process bridge linkage is reported. A displayed identity label does not establish biometric enrollment, ownership, or authentication accuracy.
+boot	248	Omniverse and identity label	In-process bridge linkage is reported. A displayed identity label does not establish biometric enrollment, ownership, or authentication accuracy.
+boot	249	Omniverse and identity label	In-process bridge linkage is reported. A displayed identity label does not establish biometric enrollment, ownership, or authentication accuracy.
+boot	250	Omniverse and identity label	In-process bridge linkage is reported. A displayed identity label does not establish biometric enrollment, ownership, or authentication accuracy.
+boot	251	Omniverse and identity label	In-process bridge linkage is reported. A displayed identity label does not establish biometric enrollment, ownership, or authentication accuracy.
+boot	252	Omniverse and identity label	In-process bridge linkage is reported. A displayed identity label does not establish biometric enrollment, ownership, or authentication accuracy.
+boot	253	Omniverse and identity label	In-process bridge linkage is reported. A displayed identity label does not establish biometric enrollment, ownership, or authentication accuracy.
+boot	254	Omniverse and identity label	In-process bridge linkage is reported. A displayed identity label does not establish biometric enrollment, ownership, or authentication accuracy.
+boot	255	Omniverse and identity label	In-process bridge linkage is reported. A displayed identity label does not establish biometric enrollment, ownership, or authentication accuracy.
+boot	256	Omniverse and identity label	In-process bridge linkage is reported. A displayed identity label does not establish biometric enrollment, ownership, or authentication accuracy.
+boot	257	Demiurge	A simulation module reports initialization. Its status contains zero particles and zero oracle activity.
+boot	258	Demiurge	A simulation module reports initialization. Its status contains zero particles and zero oracle activity.
+boot	259	Demiurge	A simulation module reports initialization. Its status contains zero particles and zero oracle activity.
+boot	260	Demiurge	A simulation module reports initialization. Its status contains zero particles and zero oracle activity.
+boot	261	Demiurge	A simulation module reports initialization. Its status contains zero particles and zero oracle activity.
+boot	262	Demiurge	A simulation module reports initialization. Its status contains zero particles and zero oracle activity.
+boot	263	Demiurge	A simulation module reports initialization. Its status contains zero particles and zero oracle activity.
+boot	264	Demiurge	A simulation module reports initialization. Its status contains zero particles and zero oracle activity.
+boot	265	Demiurge	A simulation module reports initialization. Its status contains zero particles and zero oracle activity.
+boot	266	Apotheosis	A subsystem advertises experimental features. The later counters show zero activity. The capture supplies no physical or biological result.
+boot	267	Apotheosis	A subsystem advertises experimental features. The later counters show zero activity. The capture supplies no physical or biological result.
+boot	268	Apotheosis	A subsystem advertises experimental features. The later counters show zero activity. The capture supplies no physical or biological result.
+boot	269	Apotheosis	A subsystem advertises experimental features. The later counters show zero activity. The capture supplies no physical or biological result.
+boot	270	Apotheosis	A subsystem advertises experimental features. The later counters show zero activity. The capture supplies no physical or biological result.
+boot	271	Apotheosis	A subsystem advertises experimental features. The later counters show zero activity. The capture supplies no physical or biological result.
+boot	272	Apotheosis	A subsystem advertises experimental features. The later counters show zero activity. The capture supplies no physical or biological result.
+boot	273	Apotheosis	A subsystem advertises experimental features. The later counters show zero activity. The capture supplies no physical or biological result.
+boot	274	Apotheosis	A subsystem advertises experimental features. The later counters show zero activity. The capture supplies no physical or biological result.
+boot	275	Omega	A previously existing memory-mapped file is reported. Runtime mutation and learning outcomes are absent in this capture.
+boot	276	Omega	A previously existing memory-mapped file is reported. Runtime mutation and learning outcomes are absent in this capture.
+boot	277	Omega	A previously existing memory-mapped file is reported. Runtime mutation and learning outcomes are absent in this capture.
+boot	278	Omega	A previously existing memory-mapped file is reported. Runtime mutation and learning outcomes are absent in this capture.
+boot	279	Omega	A previously existing memory-mapped file is reported. Runtime mutation and learning outcomes are absent in this capture.
+boot	280	Omega	A previously existing memory-mapped file is reported. Runtime mutation and learning outcomes are absent in this capture.
+boot	281	Omega	A previously existing memory-mapped file is reported. Runtime mutation and learning outcomes are absent in this capture.
+boot	282	Omega	A previously existing memory-mapped file is reported. Runtime mutation and learning outcomes are absent in this capture.
+boot	283	Omega	A previously existing memory-mapped file is reported. Runtime mutation and learning outcomes are absent in this capture.
+boot	284	Omega	A previously existing memory-mapped file is reported. Runtime mutation and learning outcomes are absent in this capture.
+boot	285	Omega	A previously existing memory-mapped file is reported. Runtime mutation and learning outcomes are absent in this capture.
+boot	286	Transpilers	The boot screen prints performance and success percentages. There is no test corpus, timing distribution, or compilation result in the capture to establish those values.
+boot	287	Transpilers	The boot screen prints performance and success percentages. There is no test corpus, timing distribution, or compilation result in the capture to establish those values.
+boot	288	Transpilers	The boot screen prints performance and success percentages. There is no test corpus, timing distribution, or compilation result in the capture to establish those values.
+boot	289	Transpilers	The boot screen prints performance and success percentages. There is no test corpus, timing distribution, or compilation result in the capture to establish those values.
+boot	290	Transpilers	The boot screen prints performance and success percentages. There is no test corpus, timing distribution, or compilation result in the capture to establish those values.
+boot	291	Transpilers	The boot screen prints performance and success percentages. There is no test corpus, timing distribution, or compilation result in the capture to establish those values.
+boot	292	Transpilers	The boot screen prints performance and success percentages. There is no test corpus, timing distribution, or compilation result in the capture to establish those values.
+boot	293	Transpilers	The boot screen prints performance and success percentages. There is no test corpus, timing distribution, or compilation result in the capture to establish those values.
+boot	294	Transpilers	The boot screen prints performance and success percentages. There is no test corpus, timing distribution, or compilation result in the capture to establish those values.
+boot	295	Transpilers	The boot screen prints performance and success percentages. There is no test corpus, timing distribution, or compilation result in the capture to establish those values.
+boot	296	Transpilers	The boot screen prints performance and success percentages. There is no test corpus, timing distribution, or compilation result in the capture to establish those values.
+boot	297	Transpilers	The boot screen prints performance and success percentages. There is no test corpus, timing distribution, or compilation result in the capture to establish those values.
+boot	298	Transpilers	The boot screen prints performance and success percentages. There is no test corpus, timing distribution, or compilation result in the capture to establish those values.
+boot	299	Transpilers	The boot screen prints performance and success percentages. There is no test corpus, timing distribution, or compilation result in the capture to establish those values.
+boot	300	Babel	Babel initializes target and agent configuration. Status later reports zero transmutations.
+boot	301	Babel	Babel initializes target and agent configuration. Status later reports zero transmutations.
+boot	302	Babel	Babel initializes target and agent configuration. Status later reports zero transmutations.
+boot	303	Babel	Babel initializes target and agent configuration. Status later reports zero transmutations.
+boot	304	Babel	Babel initializes target and agent configuration. Status later reports zero transmutations.
+boot	305	Babel	Babel initializes target and agent configuration. Status later reports zero transmutations.
+boot	306	Babel	Babel initializes target and agent configuration. Status later reports zero transmutations.
+boot	307	Babel	Babel initializes target and agent configuration. Status later reports zero transmutations.
+boot	308	Causal and optimizer components	A four-variable graph, two basins, and configured constraints initialize. The later instruction, mutation, and drift-check counters are all zero.
+boot	309	Causal and optimizer components	A four-variable graph, two basins, and configured constraints initialize. The later instruction, mutation, and drift-check counters are all zero.
+boot	310	Causal and optimizer components	A four-variable graph, two basins, and configured constraints initialize. The later instruction, mutation, and drift-check counters are all zero.
+boot	311	Causal and optimizer components	A four-variable graph, two basins, and configured constraints initialize. The later instruction, mutation, and drift-check counters are all zero.
+boot	312	Causal and optimizer components	A four-variable graph, two basins, and configured constraints initialize. The later instruction, mutation, and drift-check counters are all zero.
+boot	313	Causal and optimizer components	A four-variable graph, two basins, and configured constraints initialize. The later instruction, mutation, and drift-check counters are all zero.
+boot	314	Causal and optimizer components	A four-variable graph, two basins, and configured constraints initialize. The later instruction, mutation, and drift-check counters are all zero.
+boot	315	Biological interface	The local connection implementation simulates success. No live biological experiment is evidenced.
+boot	316	Biological interface	The local connection implementation simulates success. No live biological experiment is evidenced.
+boot	317	Biological interface	The local connection implementation simulates success. No live biological experiment is evidenced.
+boot	318	Biological interface	The local connection implementation simulates success. No live biological experiment is evidenced.
+boot	319	Biological interface	The local connection implementation simulates success. No live biological experiment is evidenced.
+boot	320	Biological interface	The local connection implementation simulates success. No live biological experiment is evidenced.
+boot	321	Biological interface	The local connection implementation simulates success. No live biological experiment is evidenced.
+boot	322	PSO and swarm	50 particles and 100 coordinator nodes are configured. The status shows no convergence and no thought processed.
+boot	323	PSO and swarm	50 particles and 100 coordinator nodes are configured. The status shows no convergence and no thought processed.
+boot	324	PSO and swarm	50 particles and 100 coordinator nodes are configured. The status shows no convergence and no thought processed.
+boot	325	PSO and swarm	50 particles and 100 coordinator nodes are configured. The status shows no convergence and no thought processed.
+boot	326	PSO and swarm	50 particles and 100 coordinator nodes are configured. The status shows no convergence and no thought processed.
+boot	327	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	328	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	329	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	330	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	331	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	332	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	333	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	334	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	335	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	336	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	337	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	338	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	339	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	340	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	341	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	342	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	343	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	344	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	345	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	346	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	347	Builders	There are 17 named registrations and eight core-image builders in the status panel. This boot capture contains no builder run or output validation.
+boot	348	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	349	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	350	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	351	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	352	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	353	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	354	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	355	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	356	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	357	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	358	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	359	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	360	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	361	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	362	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	363	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	364	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	365	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	366	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	367	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	368	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	369	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	370	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	371	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	372	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	373	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	374	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	375	Cluster networking	Startup prints multicast, listening, and routing messages. A TCP listener is visible for the mesh. Multi-host behavior remains untested.
+boot	376	Sync and peer guidance	The optimistic sync line is superseded by the later bind error. The log reports no bootstrap seeds.
+boot	377	Sync and peer guidance	The optimistic sync line is superseded by the later bind error. The log reports no bootstrap seeds.
+boot	378	Sync and peer guidance	The optimistic sync line is superseded by the later bind error. The log reports no bootstrap seeds.
+boot	379	Sync and peer guidance	The optimistic sync line is superseded by the later bind error. The log reports no bootstrap seeds.
+boot	380	Sync and peer guidance	The optimistic sync line is superseded by the later bind error. The log reports no bootstrap seeds.
+boot	381	Sync and peer guidance	The optimistic sync line is superseded by the later bind error. The log reports no bootstrap seeds.
+boot	382	Sync and peer guidance	The optimistic sync line is superseded by the later bind error. The log reports no bootstrap seeds.
+boot	383	Sync and peer guidance	The optimistic sync line is superseded by the later bind error. The log reports no bootstrap seeds.
+boot	384	Sync and peer guidance	The optimistic sync line is superseded by the later bind error. The log reports no bootstrap seeds.
+boot	385	Sync and peer guidance	The optimistic sync line is superseded by the later bind error. The log reports no bootstrap seeds.
+boot	386	Sync and peer guidance	The optimistic sync line is superseded by the later bind error. The log reports no bootstrap seeds.
+boot	387	Evolved startup and asynchronous error	The sync server's bind failure is printed while unrelated startup continues. This is a partial service failure within a successful shell boot.
+boot	388	Evolved startup and asynchronous error	The sync server's bind failure is printed while unrelated startup continues. This is a partial service failure within a successful shell boot.
+boot	389	Evolved startup and asynchronous error	The sync server's bind failure is printed while unrelated startup continues. This is a partial service failure within a successful shell boot.
+boot	390	Evolved startup and asynchronous error	The sync server's bind failure is printed while unrelated startup continues. This is a partial service failure within a successful shell boot.
+boot	391	Evolved startup and asynchronous error	The sync server's bind failure is printed while unrelated startup continues. This is a partial service failure within a successful shell boot.
+boot	392	Evolved startup and asynchronous error	The sync server's bind failure is printed while unrelated startup continues. This is a partial service failure within a successful shell boot.
+boot	393	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	394	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	395	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	396	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	397	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	398	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	399	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	400	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	401	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	402	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	403	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	404	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	405	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	406	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	407	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	408	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	409	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	410	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	411	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	412	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	413	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	414	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	415	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	416	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	417	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	418	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	419	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	420	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	421	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	422	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	423	Geometry, HDC, liveness and persistence bridges	Configuration and object construction are reported. No fixture, identity decision, or real-world measurement appears.
+boot	424	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	425	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	426	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	427	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	428	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	429	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	430	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	431	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	432	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	433	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	434	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	435	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	436	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	437	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	438	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	439	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	440	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	441	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	442	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	443	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	444	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	445	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	446	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	447	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	448	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	449	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	450	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	451	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	452	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	453	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	454	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	455	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	456	Image, audio, and biometric components	Components are constructed and their available methods are described. The capture supplies no sensor trace, accuracy score, or hardware validation.
+boot	457	Security self-check	The implementation reports 58.80% integrity and `Supply Chain Clean: false`. The later readiness text does not resolve that status.
+boot	458	Security self-check	The implementation reports 58.80% integrity and `Supply Chain Clean: false`. The later readiness text does not resolve that status.
+boot	459	Security self-check	The implementation reports 58.80% integrity and `Supply Chain Clean: false`. The later readiness text does not resolve that status.
+boot	460	Security self-check	The implementation reports 58.80% integrity and `Supply Chain Clean: false`. The later readiness text does not resolve that status.
+boot	461	Security self-check	The implementation reports 58.80% integrity and `Supply Chain Clean: false`. The later readiness text does not resolve that status.
+boot	462	Security self-check	The implementation reports 58.80% integrity and `Supply Chain Clean: false`. The later readiness text does not resolve that status.
+boot	463	Security self-check	The implementation reports 58.80% integrity and `Supply Chain Clean: false`. The later readiness text does not resolve that status.
+boot	464	Security self-check	The implementation reports 58.80% integrity and `Supply Chain Clean: false`. The later readiness text does not resolve that status.
+boot	465	Security self-check	The implementation reports 58.80% integrity and `Supply Chain Clean: false`. The later readiness text does not resolve that status.
+boot	466	Security self-check	The implementation reports 58.80% integrity and `Supply Chain Clean: false`. The later readiness text does not resolve that status.
+boot	467	Security self-check	The implementation reports 58.80% integrity and `Supply Chain Clean: false`. The later readiness text does not resolve that status.
+boot	468	Security self-check	The implementation reports 58.80% integrity and `Supply Chain Clean: false`. The later readiness text does not resolve that status.
+boot	469	Security self-check	The implementation reports 58.80% integrity and `Supply Chain Clean: false`. The later readiness text does not resolve that status.
+boot	470	Security self-check	The implementation reports 58.80% integrity and `Supply Chain Clean: false`. The later readiness text does not resolve that status.
+boot	471	Security self-check	The implementation reports 58.80% integrity and `Supply Chain Clean: false`. The later readiness text does not resolve that status.
+boot	472	Security self-check	The implementation reports 58.80% integrity and `Supply Chain Clean: false`. The later readiness text does not resolve that status.
+boot	473	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	474	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	475	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	476	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	477	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	478	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	479	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	480	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	481	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	482	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	483	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	484	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	485	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	486	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	487	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	488	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	489	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	490	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	491	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	492	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	493	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	494	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	495	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	496	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	497	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	498	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	499	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	500	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	501	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	502	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	503	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	504	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	505	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	506	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	507	Security module readiness	Security objects initialize. This capture contains no independent assurance of security or cryptographic strength.
+boot	508	Online banner and system state	A single boot duration and JVM memory figures are logged. The consciousness value is a computed label.
+boot	509	Online banner and system state	A single boot duration and JVM memory figures are logged. The consciousness value is a computed label.
+boot	510	Online banner and system state	A single boot duration and JVM memory figures are logged. The consciousness value is a computed label.
+boot	511	Online banner and system state	A single boot duration and JVM memory figures are logged. The consciousness value is a computed label.
+boot	512	Online banner and system state	A single boot duration and JVM memory figures are logged. The consciousness value is a computed label.
+boot	513	Online banner and system state	A single boot duration and JVM memory figures are logged. The consciousness value is a computed label.
+boot	514	Online banner and system state	A single boot duration and JVM memory figures are logged. The consciousness value is a computed label.
+boot	515	Online banner and system state	A single boot duration and JVM memory figures are logged. The consciousness value is a computed label.
+boot	516	Online banner and system state	A single boot duration and JVM memory figures are logged. The consciousness value is a computed label.
+boot	517	Online banner and system state	A single boot duration and JVM memory figures are logged. The consciousness value is a computed label.
+boot	518	Online banner and system state	A single boot duration and JVM memory figures are logged. The consciousness value is a computed label.
+boot	519	Online banner and system state	A single boot duration and JVM memory figures are logged. The consciousness value is a computed label.
+boot	520	Online banner and system state	A single boot duration and JVM memory figures are logged. The consciousness value is a computed label.
+boot	521	Online banner and system state	A single boot duration and JVM memory figures are logged. The consciousness value is a computed label.
+boot	522	Online banner and system state	A single boot duration and JVM memory figures are logged. The consciousness value is a computed label.
+boot	523	Online banner and system state	A single boot duration and JVM memory figures are logged. The consciousness value is a computed label.
+boot	524	Engine and builder status	HyperCortex's counts match its checkpoint. Absolute is explicitly uninitialized. The other engine counters distinguish initialized or seeded components from executed work.
+boot	525	Engine and builder status	HyperCortex's counts match its checkpoint. Absolute is explicitly uninitialized. The other engine counters distinguish initialized or seeded components from executed work.
+boot	526	Engine and builder status	HyperCortex's counts match its checkpoint. Absolute is explicitly uninitialized. The other engine counters distinguish initialized or seeded components from executed work.
+boot	527	Engine and builder status	HyperCortex's counts match its checkpoint. Absolute is explicitly uninitialized. The other engine counters distinguish initialized or seeded components from executed work.
+boot	528	Engine and builder status	HyperCortex's counts match its checkpoint. Absolute is explicitly uninitialized. The other engine counters distinguish initialized or seeded components from executed work.
+boot	529	Engine and builder status	HyperCortex's counts match its checkpoint. Absolute is explicitly uninitialized. The other engine counters distinguish initialized or seeded components from executed work.
+boot	530	Engine and builder status	HyperCortex's counts match its checkpoint. Absolute is explicitly uninitialized. The other engine counters distinguish initialized or seeded components from executed work.
+boot	531	Engine and builder status	HyperCortex's counts match its checkpoint. Absolute is explicitly uninitialized. The other engine counters distinguish initialized or seeded components from executed work.
+boot	532	Engine and builder status	HyperCortex's counts match its checkpoint. Absolute is explicitly uninitialized. The other engine counters distinguish initialized or seeded components from executed work.
+boot	533	Engine and builder status	HyperCortex's counts match its checkpoint. Absolute is explicitly uninitialized. The other engine counters distinguish initialized or seeded components from executed work.
+boot	534	Engine and builder status	HyperCortex's counts match its checkpoint. Absolute is explicitly uninitialized. The other engine counters distinguish initialized or seeded components from executed work.
+boot	535	Engine and builder status	HyperCortex's counts match its checkpoint. Absolute is explicitly uninitialized. The other engine counters distinguish initialized or seeded components from executed work.
+boot	536	Engine and builder status	HyperCortex's counts match its checkpoint. Absolute is explicitly uninitialized. The other engine counters distinguish initialized or seeded components from executed work.
+boot	537	Engine and builder status	HyperCortex's counts match its checkpoint. Absolute is explicitly uninitialized. The other engine counters distinguish initialized or seeded components from executed work.
+boot	538	Engine and builder status	HyperCortex's counts match its checkpoint. Absolute is explicitly uninitialized. The other engine counters distinguish initialized or seeded components from executed work.
+boot	539	Cognitive tunnel and optimizer status	Zero thoughts, instructions, mutations, drift checks, optimization cycles, and biological reads. Swarm convergence is false.
+boot	540	Cognitive tunnel and optimizer status	Zero thoughts, instructions, mutations, drift checks, optimization cycles, and biological reads. Swarm convergence is false.
+boot	541	Cognitive tunnel and optimizer status	Zero thoughts, instructions, mutations, drift checks, optimization cycles, and biological reads. Swarm convergence is false.
+boot	542	Cognitive tunnel and optimizer status	Zero thoughts, instructions, mutations, drift checks, optimization cycles, and biological reads. Swarm convergence is false.
+boot	543	Cognitive tunnel and optimizer status	Zero thoughts, instructions, mutations, drift checks, optimization cycles, and biological reads. Swarm convergence is false.
+boot	544	Cognitive tunnel and optimizer status	Zero thoughts, instructions, mutations, drift checks, optimization cycles, and biological reads. Swarm convergence is false.
+boot	545	Cognitive tunnel and optimizer status	Zero thoughts, instructions, mutations, drift checks, optimization cycles, and biological reads. Swarm convergence is false.
+boot	546	Cognitive tunnel and optimizer status	Zero thoughts, instructions, mutations, drift checks, optimization cycles, and biological reads. Swarm convergence is false.
+boot	547	Cognitive tunnel and optimizer status	Zero thoughts, instructions, mutations, drift checks, optimization cycles, and biological reads. Swarm convergence is false.
+boot	548	Cognitive tunnel and optimizer status	Zero thoughts, instructions, mutations, drift checks, optimization cycles, and biological reads. Swarm convergence is false.
+boot	549	Cognitive tunnel and optimizer status	Zero thoughts, instructions, mutations, drift checks, optimization cycles, and biological reads. Swarm convergence is false.
+boot	550	Cognitive tunnel and optimizer status	Zero thoughts, instructions, mutations, drift checks, optimization cycles, and biological reads. Swarm convergence is false.
+boot	551	Cognitive tunnel and optimizer status	Zero thoughts, instructions, mutations, drift checks, optimization cycles, and biological reads. Swarm convergence is false.
+boot	552	Cognitive tunnel and optimizer status	Zero thoughts, instructions, mutations, drift checks, optimization cycles, and biological reads. Swarm convergence is false.
+boot	553	Cognitive tunnel and optimizer status	Zero thoughts, instructions, mutations, drift checks, optimization cycles, and biological reads. Swarm convergence is false.
+boot	554	Shell footer	The help and routing menu is printed. A printed command is a discoverability cue, and its handler needs an input/output test to establish behavior.
+boot	555	Shell footer	The help and routing menu is printed. A printed command is a discoverability cue, and its handler needs an input/output test to establish behavior.
+boot	556	Shell footer	The help and routing menu is printed. A printed command is a discoverability cue, and its handler needs an input/output test to establish behavior.
+boot	557	Shell footer	The help and routing menu is printed. A printed command is a discoverability cue, and its handler needs an input/output test to establish behavior.
+boot	558	Shell footer	The help and routing menu is printed. A printed command is a discoverability cue, and its handler needs an input/output test to establish behavior.
+boot	559	Shell footer	The help and routing menu is printed. A printed command is a discoverability cue, and its handler needs an input/output test to establish behavior.
+boot	560	Shell footer	The help and routing menu is printed. A printed command is a discoverability cue, and its handler needs an input/output test to establish behavior.
+boot	561	Shell footer	The help and routing menu is printed. A printed command is a discoverability cue, and its handler needs an input/output test to establish behavior.
+boot	562	Shell footer	The help and routing menu is printed. A printed command is a discoverability cue, and its handler needs an input/output test to establish behavior.
+boot	563	Shell footer	The help and routing menu is printed. A printed command is a discoverability cue, and its handler needs an input/output test to establish behavior.
+boot	564	Shell footer	The help and routing menu is printed. A printed command is a discoverability cue, and its handler needs an input/output test to establish behavior.
+boot	565	Shell footer	The help and routing menu is printed. A printed command is a discoverability cue, and its handler needs an input/output test to establish behavior.
+boot	566	Shell footer	The help and routing menu is printed. A printed command is a discoverability cue, and its handler needs an input/output test to establish behavior.
+boot	567	Shell footer	The help and routing menu is printed. A printed command is a discoverability cue, and its handler needs an input/output test to establish behavior.
+boot	568	Shell footer	The help and routing menu is printed. A printed command is a discoverability cue, and its handler needs an input/output test to establish behavior.
+boot	569	Shell footer	The help and routing menu is printed. A printed command is a discoverability cue, and its handler needs an input/output test to establish behavior.
+boot	570	Interactive prompt	Capture reaches `fraynix>`. A separate live thread check confirms the process is accepting shell input.
+status	1	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	2	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	3	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	4	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	5	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	6	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	7	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	8	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	9	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	10	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	11	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	12	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	13	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	14	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	15	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	16	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	17	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	18	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	19	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	20	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	21	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	22	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	23	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	24	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	25	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	26	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	27	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	28	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	29	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	30	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	31	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	32	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	33	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	34	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	35	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	36	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	37	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	38	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	39	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	40	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	41	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	42	`status` echoes the system panel with the same core counts.	A dispatched shell command renders the main status panel. Labels and counters have different evidentiary weight.
+status	43	FrayFS reports seven files totaling 147 bytes.	The in-process volume has the virtual files seeded during startup.
+status	44	FrayFS reports seven files totaling 147 bytes.	The in-process volume has the virtual files seeded during startup.
+status	45	FrayFS reports seven files totaling 147 bytes.	The in-process volume has the virtual files seeded during startup.
+status	46	FrayFS reports seven files totaling 147 bytes.	The in-process volume has the virtual files seeded during startup.
+status	47	FrayFS reports seven files totaling 147 bytes.	The in-process volume has the virtual files seeded during startup.
+status	48	FrayFS reports seven files totaling 147 bytes.	The in-process volume has the virtual files seeded during startup.
+status	49	FrayFS reports seven files totaling 147 bytes.	The in-process volume has the virtual files seeded during startup.
+status	50	FrayFS reports seven files totaling 147 bytes.	The in-process volume has the virtual files seeded during startup.
+status	51	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	52	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	53	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	54	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	55	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	56	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	57	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	58	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	59	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	60	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	61	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	62	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	63	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	64	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	65	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	66	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	67	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	68	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	69	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	70	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	71	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	72	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	73	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	74	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	75	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	76	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	77	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	78	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	79	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	80	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	81	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	82	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	83	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	84	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	85	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	86	Gravity reports 10,719 ticks at a nominal 100 ms cadence. Fusion reports 1,085 seconds of uptime and zero collisions and fusions. Registry generation is 10,719 with zero nodes.	Background ticking and generation advancement are observable with an empty registry. The fusion path remained idle during this sample.
+status	87	HyperCortex reports 4,096 nodes, 16 dimensions and 205 cycles.	The status fields match the checkpoint header.
+status	88	HyperCortex reports 4,096 nodes, 16 dimensions and 205 cycles.	The status fields match the checkpoint header.
+status	89	HyperCortex reports 4,096 nodes, 16 dimensions and 205 cycles.	The status fields match the checkpoint header.
+status	90	HyperCortex reports 4,096 nodes, 16 dimensions and 205 cycles.	The status fields match the checkpoint header.
+status	91	HyperCortex reports 4,096 nodes, 16 dimensions and 205 cycles.	The status fields match the checkpoint header.
+status	92	HyperCortex reports 4,096 nodes, 16 dimensions and 205 cycles.	The status fields match the checkpoint header.
+status	93	HyperCortex reports 4,096 nodes, 16 dimensions and 205 cycles.	The status fields match the checkpoint header.
+status	94	HyperCortex reports 4,096 nodes, 16 dimensions and 205 cycles.	The status fields match the checkpoint header.
+status	95	HyperCortex reports 4,096 nodes, 16 dimensions and 205 cycles.	The status fields match the checkpoint header.
+status	96	HyperCortex reports 4,096 nodes, 16 dimensions and 205 cycles.	The status fields match the checkpoint header.
+status	97	HyperCortex reports 4,096 nodes, 16 dimensions and 205 cycles.	The status fields match the checkpoint header.
+status	98	HyperCortex reports 4,096 nodes, 16 dimensions and 205 cycles.	The status fields match the checkpoint header.
+status	99	HyperCortex reports 4,096 nodes, 16 dimensions and 205 cycles.	The status fields match the checkpoint header.
+status	100	HyperCortex reports 4,096 nodes, 16 dimensions and 205 cycles.	The status fields match the checkpoint header.
+status	101	HyperCortex reports 4,096 nodes, 16 dimensions and 205 cycles.	The status fields match the checkpoint header.
+status	102	HyperCortex reports 4,096 nodes, 16 dimensions and 205 cycles.	The status fields match the checkpoint header.
+status	103	HyperCortex reports 4,096 nodes, 16 dimensions and 205 cycles.	The status fields match the checkpoint header.
+status	104	HyperCortex reports 4,096 nodes, 16 dimensions and 205 cycles.	The status fields match the checkpoint header.
+status	105	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	106	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	107	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	108	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	109	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	110	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	111	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	112	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	113	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	114	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	115	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	116	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	117	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	118	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	119	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	120	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	121	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	122	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	123	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	124	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	125	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	126	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	127	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	128	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	129	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	130	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	131	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	132	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	133	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	134	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	135	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	136	Prime reports 7,693 cycles, `sin(x)`, and simulated time 102.1800. New shadow, axiom, mutation, and JIT counters are zero.	These status fields match the checkpoint header. The retained cycle history does not establish new learning in the current session.
+status	137	Akashic reports 2,538 indexed blocks and chain length 2,617. The four category counters sum to 2,617.	The 79-entry difference is observable. Duplicate references, stale indices, and integrity remain open until the structures are compared.
+status	138	Akashic reports 2,538 indexed blocks and chain length 2,617. The four category counters sum to 2,617.	The 79-entry difference is observable. Duplicate references, stale indices, and integrity remain open until the structures are compared.
+status	139	Akashic reports 2,538 indexed blocks and chain length 2,617. The four category counters sum to 2,617.	The 79-entry difference is observable. Duplicate references, stale indices, and integrity remain open until the structures are compared.
+status	140	Akashic reports 2,538 indexed blocks and chain length 2,617. The four category counters sum to 2,617.	The 79-entry difference is observable. Duplicate references, stale indices, and integrity remain open until the structures are compared.
+status	141	Akashic reports 2,538 indexed blocks and chain length 2,617. The four category counters sum to 2,617.	The 79-entry difference is observable. Duplicate references, stale indices, and integrity remain open until the structures are compared.
+status	142	Akashic reports 2,538 indexed blocks and chain length 2,617. The four category counters sum to 2,617.	The 79-entry difference is observable. Duplicate references, stale indices, and integrity remain open until the structures are compared.
+status	143	Akashic reports 2,538 indexed blocks and chain length 2,617. The four category counters sum to 2,617.	The 79-entry difference is observable. Duplicate references, stale indices, and integrity remain open until the structures are compared.
+status	144	Akashic reports 2,538 indexed blocks and chain length 2,617. The four category counters sum to 2,617.	The 79-entry difference is observable. Duplicate references, stale indices, and integrity remain open until the structures are compared.
+status	145	Akashic reports 2,538 indexed blocks and chain length 2,617. The four category counters sum to 2,617.	The 79-entry difference is observable. Duplicate references, stale indices, and integrity remain open until the structures are compared.
+status	146	Akashic reports 2,538 indexed blocks and chain length 2,617. The four category counters sum to 2,617.	The 79-entry difference is observable. Duplicate references, stale indices, and integrity remain open until the structures are compared.
+status	147	Akashic reports 2,538 indexed blocks and chain length 2,617. The four category counters sum to 2,617.	The 79-entry difference is observable. Duplicate references, stale indices, and integrity remain open until the structures are compared.
+status	148	Akashic reports 2,538 indexed blocks and chain length 2,617. The four category counters sum to 2,617.	The 79-entry difference is observable. Duplicate references, stale indices, and integrity remain open until the structures are compared.
+status	149	Akashic reports 2,538 indexed blocks and chain length 2,617. The four category counters sum to 2,617.	The 79-entry difference is observable. Duplicate references, stale indices, and integrity remain open until the structures are compared.
+status	150	Akashic reports 2,538 indexed blocks and chain length 2,617. The four category counters sum to 2,617.	The 79-entry difference is observable. Duplicate references, stale indices, and integrity remain open until the structures are compared.
+status	151	Akashic reports 2,538 indexed blocks and chain length 2,617. The four category counters sum to 2,617.	The 79-entry difference is observable. Duplicate references, stale indices, and integrity remain open until the structures are compared.
+status	152	Next-gen status exposes zero instructions, mutations, drift checks, biological reads, and uncaging actions.	These counters establish the idle baseline for later tests.
+status	153	Next-gen status exposes zero instructions, mutations, drift checks, biological reads, and uncaging actions.	These counters establish the idle baseline for later tests.
+status	154	Next-gen status exposes zero instructions, mutations, drift checks, biological reads, and uncaging actions.	These counters establish the idle baseline for later tests.
+status	155	Next-gen status exposes zero instructions, mutations, drift checks, biological reads, and uncaging actions.	These counters establish the idle baseline for later tests.
+status	156	Next-gen status exposes zero instructions, mutations, drift checks, biological reads, and uncaging actions.	These counters establish the idle baseline for later tests.
+status	157	Next-gen status exposes zero instructions, mutations, drift checks, biological reads, and uncaging actions.	These counters establish the idle baseline for later tests.
+status	158	Next-gen status exposes zero instructions, mutations, drift checks, biological reads, and uncaging actions.	These counters establish the idle baseline for later tests.
+status	159	Next-gen status exposes zero instructions, mutations, drift checks, biological reads, and uncaging actions.	These counters establish the idle baseline for later tests.
+status	160	Next-gen status exposes zero instructions, mutations, drift checks, biological reads, and uncaging actions.	These counters establish the idle baseline for later tests.
+status	161	Next-gen status exposes zero instructions, mutations, drift checks, biological reads, and uncaging actions.	These counters establish the idle baseline for later tests.
+status	162	Next-gen status exposes zero instructions, mutations, drift checks, biological reads, and uncaging actions.	These counters establish the idle baseline for later tests.
+status	163	Next-gen status exposes zero instructions, mutations, drift checks, biological reads, and uncaging actions.	These counters establish the idle baseline for later tests.
+status	164	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	165	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	166	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	167	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	168	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	169	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	170	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	171	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	172	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	173	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	174	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	175	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	176	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	177	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	178	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	179	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	180	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	181	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	182	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	183	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	184	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	185	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	186	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	187	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	188	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	189	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	190	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	191	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	192	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	193	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	194	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	195	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	196	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	197	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	198	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	199	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
+status	200	Prompt returns at line 164. The remainder is blank.	The command completed and the shell was ready for the next input.
