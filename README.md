@@ -1,3 +1,7 @@
+<!-- status-badge:start -->
+[![Status: Maintained](https://img.shields.io/badge/status-Maintained-blue)](#current-status-dec-14-2026)
+<!-- status-badge:end -->
+
 # FRAYMUS AGI System
 
 **Autonomous Emergent Ontological Network - Single Page Web Application**
